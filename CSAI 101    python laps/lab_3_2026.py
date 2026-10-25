@@ -166,7 +166,7 @@
 #     if x <= 100 and  x > 0 :
 #         b.append(1)
 #         count_of_v += 1
-#         summition_for_AVG += x         # i here it means add value of index i to summition_for_Avg  ,السؤال بقا ايه اللي الدكتور بقا كان بيقوله على طريقة كتابة اللوب ؟؟!
+#         summition_for_AVG += x          
 #     else :
 #         count_0f_invalide += 1 
 #         b.append(0)
