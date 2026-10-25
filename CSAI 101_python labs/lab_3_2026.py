@@ -90,7 +90,7 @@
 
 #Q_7 : 
 
-# x = input ( " Enter a sentenc :")
+# x = input ( " Enter a sentence :")
 # counter = 0
 
 # Vowels = ["a","e","o","i","u"]
@@ -129,7 +129,7 @@
 # for i in range (len(S_1)):
 #     if  S_1[i] != S_2[i]  :
        
-#        print ("Mismach at index :" , i)
+#        print ("Mismatch at index :" , i)
 #        mismatch = True 
 
    
@@ -278,7 +278,6 @@ else:
     print("The highest grade is:", highest, "at position", highest_pos) # [CHANGED] أضفنا المكان
     print("Count of grades above average:", count_above_avg)
     print("Count of grades above 85:", count_above_85) 
-
 
 
 
