@@ -32,7 +32,7 @@
 
 
 
-#sol_2 :
+#sol_2__Q2 :
 
 # N = int (input ( "Enter num of items : "))
 # bill=0
@@ -43,7 +43,7 @@
 #         bill*=0.9
 # print (bill) 
 
-#---------------------------------------------------
+#_______________________________________________________________________________________________________________________________________________________________________________________
 #sheet problems :
 #---------------
 #Q_3 :
@@ -277,7 +277,7 @@ else:
     print("The lowest grade is:", lowest, "at position", lowest_pos)    # [CHANGED] أضفنا المكان
     print("The highest grade is:", highest, "at position", highest_pos) # [CHANGED] أضفنا المكان
     print("Count of grades above average:", count_above_avg)
-    print("Count of grades above 85:", count_above_85)
+    print("Count of grades above 85:", count_above_85) 
 
 
 
