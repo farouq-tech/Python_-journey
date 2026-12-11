@@ -1,3 +1,10 @@
+#Name : Farouq Arabi Farouq 
+#ID: 202511182
+#section:18 
+#--------------------------
+
+
+
 #Q_1 :
 # def myfun1():
 #     x = input("Enter List x:").split()
@@ -64,7 +71,7 @@
 # 
 # Q_4 :
 
-# from temp_lab9 import temp 
+# from functions_sheet9 import temp 
 
 # F = float(input("Enter the temp :")) 
 # C ,K = temp(F)
@@ -78,7 +85,7 @@
 
 #Q_5 :
 
-# from function_Q5_sheet9 import recpol
+# from functions_sheet9 import recpol
 
 # x = float(input ( "Enter x :"))
 # y = float(input ( "Enter y :"))
@@ -93,5 +100,43 @@
 
 ##__________________________________________________________
 #Q_6 :
+
+# from functions_sheet9 import scoreToGrade
+
+# x = input ("Enter students scores :").split()
+# Grade=[]
+# for i in x :
+#     Grade.append(scoreToGrade(int(i)))
+# print(Grade)
+
+
+#_____________________________________
+
+#Q_7 :
+# from functions_sheet9 import getInput, convert_2_radian, show_result
+
+# d = getInput()
+# r = convert_2_radian(d)
+# show_result(d, r)
+
+
+
+#____________________________________
+
+
+#Q_8 : 
+
+# def reverse_string(s):
+#     result = []
+#     for i in range(len(s) - 1, -1, -1):
+#         result.append(s[i])
+#     return "".join(result)
+
+# s = input("Insert your string: ")
+# print("The reversed string is:", reverse_string(s))
+
+#__________________________
+#Q_9:
+
 
 
